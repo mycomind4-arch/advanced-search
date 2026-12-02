@@ -1,3 +1,4 @@
+import { isIP } from 'node:net';
 import type { SearchAdapter, SearchMode, SearchObservation, SearchRequest } from '../core/types.js';
 
 /**
@@ -16,13 +17,50 @@ function finding(provider: string, url: string, title: string, queryJobId: strin
 export class PublicFtpAdapter implements SearchAdapter {
   readonly id = 'computer-ftp';
   readonly modes: SearchMode[] = ['text', 'image', 'document', 'metadata'];
-  constructor(private readonly computer: ComputerExecutor | undefined) {}
-  async isAvailable(): Promise<boolean> { return Boolean(this.computer); }
+  private readonly allowedHosts: Set<string>;
+
+  constructor(private readonly computer: ComputerExecutor | undefined, allowedHosts: string[] = []) {
+    this.allowedHosts = new Set(
+      allowedHosts
+        .map((host) => host.trim().toLowerCase().replace(/\.$/, ''))
+        .filter((host) => Boolean(host) && isIP(host) === 0),
+    );
+  }
+
+  async isAvailable(): Promise<boolean> {
+    return Boolean(this.computer && this.allowedHosts.size > 0);
+  }
+
   async search(request: SearchRequest): Promise<SearchObservation[]> {
-    if (!this.computer || !request.query) return [];
-    // Read-only, bounded directory listing/search. The Computer egress policy must
-    // restrict this to explicitly approved public FTP hosts.
-    const result = await this.computer.exec('curl', ['--fail', '--silent', '--show-error', '--max-time', '20', '--list-only', request.query]);
+    if (!this.computer || !request.query || !this.allowedHosts.size || request.query.length > 2048) return [];
+
+    let target: URL;
+    try {
+      target = new URL(request.query);
+    } catch {
+      return [];
+    }
+
+    const hostname = target.hostname.toLowerCase().replace(/\.$/, '');
+    if (
+      !['ftp:', 'ftps:'].includes(target.protocol) ||
+      !hostname ||
+      isIP(hostname) !== 0 ||
+      !this.allowedHosts.has(hostname) ||
+      target.username ||
+      target.password ||
+      (target.port !== '' && !['21', '990'].includes(target.port))
+    ) {
+      return [];
+    }
+
+    // The exact host allowlist is enforced here as well as by the Computer
+    // workspace's network egress policy. Credentials and arbitrary protocols
+    // are rejected before curl is invoked.
+    const result = await this.computer.exec('curl', [
+      '--fail', '--silent', '--show-error', '--max-time', '20',
+      '--proto', '=ftp,ftps', '--list-only', target.toString(),
+    ]);
     if (result.exitCode !== 0) return [];
     return result.stdout.split(/\r?\n/).filter(Boolean).slice(0, request.budget?.maxJobs ?? 100)
       .map((line) => finding(this.id, line, line, request.id, 'ftp'));
