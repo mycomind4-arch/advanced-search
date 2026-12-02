@@ -309,7 +309,8 @@ export const builtInAdapters: SearchAdapter[] = [
 ];
 
 export function createComputerLegacyAdapters(computer: ComputerExecutor | undefined): SearchAdapter[] {
-  const ftp = new PublicFtpAdapter(computer);
+  const ftpHosts = (process.env.ADVANCED_SEARCH_FTP_HOSTS ?? '').split(',').map((x) => x.trim()).filter(Boolean);
+  const ftp = new PublicFtpAdapter(computer, ftpHosts);
   const nntp = new PublicNntpAdapter(computer, (process.env.ADVANCED_SEARCH_NNTP_SERVERS ?? '').split(',').map((x) => x.trim()).filter(Boolean));
   return [ftp, nntp];
 }
