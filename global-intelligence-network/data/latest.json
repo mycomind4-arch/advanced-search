@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "runId": "20261207085904008",
-  "generatedAt": "2026-12-07T08:59:04.008Z",
+  "runId": "20261208023717030",
+  "generatedAt": "2026-12-08T02:37:17.030Z",
   "horizonDays": 90,
   "officialSourceStatus": [
     {
       "id": "usgs",
       "status": "ok",
-      "inspected": 6,
-      "accepted": 6
+      "inspected": 4,
+      "accepted": 4
     },
     {
       "id": "noaa-space-weather",
       "status": "ok",
-      "inspected": 49,
+      "inspected": 43,
       "accepted": 12
     },
     {
@@ -51,19 +51,19 @@
     {
       "role": "military",
       "status": "ok",
-      "inspected": 11,
+      "inspected": 15,
       "accepted": 3
     },
     {
       "role": "geopolitics",
       "status": "ok",
-      "inspected": 2,
-      "accepted": 2
+      "inspected": 4,
+      "accepted": 3
     },
     {
       "role": "finance",
       "status": "ok",
-      "inspected": 7,
+      "inspected": 5,
       "accepted": 3
     },
     {
@@ -81,19 +81,19 @@
     {
       "role": "earth-space",
       "status": "ok",
-      "inspected": 29,
+      "inspected": 32,
       "accepted": 3
     },
     {
       "role": "open-source-media",
       "status": "ok",
-      "inspected": 23,
+      "inspected": 24,
       "accepted": 3
     },
     {
       "role": "public-records",
       "status": "ok",
-      "inspected": 13,
+      "inspected": 14,
       "accepted": 3
     },
     {
@@ -104,27 +104,30 @@
     }
   ],
   "counts": {
-    "officialRecords": 57,
-    "unverifiedLeads": 26,
+    "officialRecords": 55,
+    "unverifiedLeads": 27,
     "failedOfficialSources": 0,
     "failedRoleSearches": 0
   },
   "comparisons": {
     "baselineAvailable": true,
-    "previousRunId": "20261206205734464",
-    "newInSample": 8,
+    "previousRunId": "20261207085904008",
+    "newInSample": 11,
     "newOfficialRecords": 1,
-    "newUnverifiedLeads": 7,
-    "absentFromSample": 2,
+    "newUnverifiedLeads": 10,
+    "absentFromSample": 3,
     "newObservationIds": [
-      "698c5afff37adc59b3a06fe3",
-      "3917ab03da5b00f15d366072",
-      "0ce30c4f01a9ae56076bc74f",
-      "6207d49cc2be7ab378f169c1",
-      "0c0f303c9ef442d2f1582e04",
-      "868a1f05591bcd53ba8b8814",
-      "ee80ce80531608f9b3d587ad",
-      "d769be18f88daf39d7358b5a"
+      "b02b2bf1c9a91d14e936b556",
+      "71cafd44b2fb3e5e19124927",
+      "e2ab87db4c96108eaf4f313f",
+      "40cdeb475653e1cf2fab092b",
+      "c4858097876ab545f4ad68c7",
+      "7012e4477dc9e9bb10d1b8f8",
+      "79e9d2179acc1d67e379db9f",
+      "829d63ee638f9bd28c7c3d8c",
+      "177783d236e64cbf3a072ae8",
+      "2a746c523004c15a2e4dec86",
+      "e3977f1a8a68b22fbfa8b9bb"
     ],
     "note": "Run-to-run sample differences are not necessarily new or resolved world events."
   },
@@ -138,6 +141,62 @@
   },
   "observations": [
     {
+      "id": "b02b2bf1c9a91d14e936b556",
+      "title": "Emergency crews prepare for millions of visitors at Salt Lake Temple open house - Deseret News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbV9feWVrMEhyWjlTZWNQVkZ2WEdQcGVCc0p1SFJVNmptT2gwMUdxTF9lQzdXcWxZdnQwWFZzR19PQlV5SjVBWndtUVN1MVRTRXBJRjRDVzJFU2NUTzhFSDJ0alpoVnlRb1JRS2wyeUp3TlZ0ZFFPSEtsOEs1cHRkSzIxSkQ3WGNrOVg4WWNYVnRnRDFFdWc1MHhJVVpjYWVILWpOYw?oc=5",
+      "source": "news-rss",
+      "domain": "open-source-media",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "Emergency crews prepare for millions of visitors at Salt Lake Temple open house&nbsp;&nbsp;Deseret News",
+      "publishedAt": "2026-12-07T23:25:37.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "71cafd44b2fb3e5e19124927",
+      "title": "New Swedish cabinet sticking to Ukraine support, own military expansion: Official - Breaking Defense",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmNRdUFoRU5mdGFra2pwTFlmLWdHMGhRMnNuSC1uMHBsRDA4MVNhM28ydkVrSmdzRmNuUFgtME1ZZklqdUxiWG9OWW9aQndrYURvSnY0RlE3WVIyN2xsSDNkR1d4VjJlVDVYdmtZWmNkU0VCUmVtUkpfcnhicHpuQjdGanJlTHhvR2xHeTFXNGNiUGw4bUlKMlI5SjBSVWV3eGxRbjJ0anRMQlZHeThtVGNYRE1ITzA?oc=5",
+      "source": "news-rss",
+      "domain": "military",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "New Swedish cabinet sticking to Ukraine support, own military expansion: Official&nbsp;&nbsp;Breaking Defense",
+      "publishedAt": "2026-12-07T18:20:37.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "e2ab87db4c96108eaf4f313f",
+      "title": "NOAA Satellites Observe the Landfall of Hurricane Isaias - National Environmental Satellite, Data, and Information Service (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXNISWhSR2ZnVEFUZXlJUXAzX0xIU29jalBlczFFWEtUdEZsUnZPZmEwMFR6U3otWmhscjhTUVJNVk1id2tMWHUyMk1VX2Q1Q21UZzFWNmJoR3pMRzNUcERwNUh5clRVTDZFa1hmMlJoX2hvcXlMNlJGRWJqV0ZmZmFsQzh1Umt1bjJlTlJVNUlnT1k?oc=5",
+      "source": "news-rss",
+      "domain": "earth-space",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "NOAA Satellites Observe the Landfall of Hurricane Isaias&nbsp;&nbsp;National Environmental Satellite, Data, and Information Service (.gov)",
+      "publishedAt": "2026-12-07T18:02:59.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "b77d53c476615ad36e122c5c",
+      "title": "Tropical Cyclone Bertrand",
+      "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+      "source": "nasa-natural-events",
+      "domain": "earth-space",
+      "kind": "observed-hazard",
+      "classification": "official-record",
+      "description": "Ongoing event (may have begun much earlier than this report)",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
       "id": "698c5afff37adc59b3a06fe3",
       "title": "Space Weather Message Code: ALTEF3 Serial Number: 3785 Issue Time: 2026 Dec 07 0512 UTC CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Continuation o",
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
@@ -147,7 +206,35 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTEF3 Serial Number: 3785 Issue Time: 2026 Dec 07 0512 UTC CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Continuation of Serial Number: 3784 Begin Time: 2026 Dec 06 0705 UTC Yesterday Maximum 2MeV Flux: 2622 pfu Max time: 2026 Dec 06 1745 UTC",
       "publishedAt": "2026-12-07T05:12:21.717Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "40cdeb475653e1cf2fab092b",
+      "title": "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "cisa-exploited-vulnerabilities",
+      "domain": "infrastructure-cyber",
+      "kind": "security-advisory",
+      "classification": "official-record",
+      "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "c4858097876ab545f4ad68c7",
+      "title": "Lim Woong-soon's Diplomatic Career Reflects South Korea's Political Shifts - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSE01Mlp5b1JVOG1mSDI3S1ViYnRYQmt1Vldkd08yQUt0cEp6N1hiTHZQS19FQ1VhRWYzWmNyb0ZzMEFXRV9GV1lsNTk5LVdLTEI4TzN4MHRCR1E3SW0wZ2ktNkhVbnJuNVBvcUpEYXA0dGRoSUQzanh6bFl4ZUNxTGQyUWJMYTZi?oc=5",
+      "source": "news-rss",
+      "domain": "geopolitics",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "Lim Woong-soon's Diplomatic Career Reflects South Korea's Political Shifts&nbsp;&nbsp;조선일보",
+      "publishedAt": "2026-12-06T20:25:05.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -161,35 +248,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTTP2 Serial Number: 1535 Issue Time: 2026 Dec 06 1846 UTC ALERT: Type II Radio Emission Begin Time: 2026 Dec 06 1726 UTC Estimate Velocity: 521 km/s Comment:",
       "publishedAt": "2026-12-06T18:46:42.973Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "b77d53c476615ad36e122c5c",
-      "title": "Tropical Cyclone Bertrand",
-      "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
-      "source": "nasa-natural-events",
-      "domain": "earth-space",
-      "kind": "observed-hazard",
-      "classification": "official-record",
-      "description": "Ongoing event (may have begun much earlier than this report)",
-      "publishedAt": "2026-12-06T18:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "3917ab03da5b00f15d366072",
-      "title": "𝐁𝐮𝐧𝐠𝐨𝐦𝐚 𝐢𝐧𝐭𝐞𝐧𝐬𝐢𝐟𝐢𝐞𝐬 𝐟𝐢𝐫𝐞 𝐝𝐫𝐢𝐥𝐥𝐬 𝐚𝐡𝐞𝐚𝐝 𝐨𝐟 𝐟𝐞𝐬𝐭𝐢𝐯𝐞 𝐬𝐞𝐚𝐬𝐨𝐧. The Bungoma County Department of Fire Services has launched an aggressive safety campaign to protect lives and property ahead",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkxxY3Zxa01OMzBJVW94b3NHS3F3RTVZMVRPUXNUaml5eDRXQ0dlSk1yVnJLNHpxMTBFUE5MdU44WVdMZTBiZEFqaWFZTTU3REplS1dwRGR3UjBtdEcwSjRKWnFaNnNnR3JIcXY3UnpBSmNrcmhPb2FkdHhOTDFXLVh3d00tMkNuMTVqVFlpUmZYWWdNT2dEc050OTV2MWFDbDNsa1ZaM1Q0aUxkQUxKTFZld1lLdHdaanF1UU5MemZCdF93TzZjbFpoaDgxWkpneC1RVnh4clFFdzhDakE?oc=5",
-      "source": "news-rss",
-      "domain": "open-source-media",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "𝐁𝐮𝐧𝐠𝐨𝐦𝐚 𝐢𝐧𝐭𝐞𝐧𝐬𝐢𝐟𝐢𝐞𝐬 𝐟𝐢𝐫𝐞 𝐝𝐫𝐢𝐥𝐥𝐬 𝐚𝐡𝐞𝐚𝐝 𝐨𝐟 𝐟𝐞𝐬𝐭𝐢𝐯𝐞 𝐬𝐞𝐚𝐬𝐨𝐧. The Bungoma County Department of Fire Services has launched an aggressive safety campaign to protect lives and property ahead of the festive season. The initiative kicked&nbsp;&nbsp;Facebook",
-      "publishedAt": "2026-12-06T12:04:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -203,7 +262,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTEF3 Serial Number: 3784 Issue Time: 2026 Dec 06 0733 UTC ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Threshold Reached: 2026 Dec 06 0705 UTC Station: GOES-19 Comment:",
       "publishedAt": "2026-12-06T07:33:34.397Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -217,7 +276,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: WARK04 Serial Number: 5462 Issue Time: 2026 Dec 05 2211 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 05 2210 UTC Valid To: 2026 Dec 06 1200 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.noaa.gov/noaa-scales-explanation Potential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude. Induced Currents - Weak power grid ",
       "publishedAt": "2026-12-05T22:11:38.113Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -231,7 +290,7 @@
       "classification": "unverified-lead",
       "description": "Severe Storm Risk Increases for North and Central Georgia&nbsp;&nbsp;Cobb Courier",
       "publishedAt": "2026-12-05T11:50:58.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -245,7 +304,7 @@
       "classification": "unverified-lead",
       "description": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting&nbsp;&nbsp;Centers for Disease Control and Prevention | CDC (.gov)",
       "publishedAt": "2026-12-05T04:00:08.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -259,7 +318,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -273,7 +332,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: WARK04 Serial Number: 5461 Issue Time: 2026 Dec 04 2313 UTC EXTENDED WARNING: Geomagnetic K-index of 4 expected Extension to Serial Number: 5460 Valid From: 2026 Dec 04 0429 UTC Now Valid Until: 2026 Dec 05 1200 UTC Warning Condition: Persistence NOAA Space Weather Scale descriptions can be found at www.swpc.noaa.gov/noaa-scales-explanation Potential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic ",
       "publishedAt": "2026-12-04T23:13:08.267Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -287,7 +346,7 @@
       "classification": "official-record",
       "description": "Recorded significant earthquake; not a future-event forecast",
       "publishedAt": "2026-12-04T22:15:57.515Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -301,21 +360,21 @@
       "classification": "unverified-lead",
       "description": "Fiscal dominance redux&nbsp;&nbsp;Interest.co.nz",
       "publishedAt": "2026-12-04T22:03:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
     {
-      "id": "0ce30c4f01a9ae56076bc74f",
-      "title": "Moscow, Minsk Claim NATO Threatens Their Security, Call for End to Europe’s Militarization - Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RWmNfRGFFZktfcTZ2V3NpQnNzaFBlRjJWWmlPZm1kaEdFaXotZG9XZFRvNHp0c1dOU3lEYTJhN2dXX2xnVFZYU3NEcw?oc=5",
+      "id": "7012e4477dc9e9bb10d1b8f8",
+      "title": "Emergency response drill planned for Monday morning at Temple Square - Gephardt Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHVpWDg2b0l0UGtFdHVoakQtTzFrMEZFLUhNZkdoUnYzRDJ1cUdrR1dFOXlua0dzSnJCQjlqTEo1WVowb1dQVlZjY1BaWjVKaDhBNDc5ajhUVGRSM3ZETEZnS3ZkcHBEQW5wMW9BblU2RlFXSWFLTEh1cGNwemxUTXN4VWZPcFRnWmx5dEh2eDJRYVoxZEdRTmJ0QWU4YTRSSWxn?oc=5",
       "source": "news-rss",
-      "domain": "military",
+      "domain": "open-source-media",
       "kind": "public-reporting",
       "classification": "unverified-lead",
-      "description": "Moscow, Minsk Claim NATO Threatens Their Security, Call for End to Europe’s Militarization&nbsp;&nbsp;Kyiv Post",
-      "publishedAt": "2026-12-04T19:09:53.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "description": "Emergency response drill planned for Monday morning at Temple Square&nbsp;&nbsp;Gephardt Daily News",
+      "publishedAt": "2026-12-04T21:01:57.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -329,7 +388,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: WARK04 Serial Number: 5460 Issue Time: 2026 Dec 04 0430 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 04 0429 UTC Valid To: 2026 Dec 04 2359 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.noaa.gov/noaa-scales-explanation Potential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude. Induced Currents - Weak power grid ",
       "publishedAt": "2026-12-04T04:30:03.690Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -343,7 +402,7 @@
       "classification": "unverified-lead",
       "description": "Moscow’s Manufactured Crisis Raises Concerns Over Further Escalation With Europe&nbsp;&nbsp;Kyiv Post",
       "publishedAt": "2026-12-04T04:07:46.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -357,7 +416,7 @@
       "classification": "official-record",
       "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -371,7 +430,7 @@
       "classification": "official-record",
       "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -385,7 +444,7 @@
       "classification": "official-record",
       "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -399,7 +458,7 @@
       "classification": "official-record",
       "description": "The interim final rule that the Department of the Interior (DOI) is promulgating here establishes procedures for approving requests for assistance, placing rated orders, providing special priorities assistance, and issuing allocation orders under section 101 of the Defense Production Act (DPA), among other procedural and administrative provisions. In all cases, these provisions are based on the existing regulations that guide DOE's exercise of th",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -413,35 +472,7 @@
       "classification": "official-record",
       "description": "Recorded significant earthquake; not a future-event forecast",
       "publishedAt": "2026-12-03T20:05:50.510Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "6207d49cc2be7ab378f169c1",
-      "title": "Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1V2Wk1Pdzl4UDZGTno2a1VUdEVCaE1zcVM2eUQtNzMwcm5iNEZkU0o4b2VjNVVwU0drcnJ6aTR3bHZDcjFYU0lvVUh1QXBqWndaYUtZa1BrS2l1RlpPaWZfVEJNeGdFenk0aFVvalBpckdzQ1oyM1ViTXBYSndlX0RYa2hpTHJIeFNNamxfZUtsUFd6a29uYnBKeWRUMGFIeUVIc1M5eGhUdw?oc=5",
-      "source": "news-rss",
-      "domain": "public-health",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global&nbsp;&nbsp;ReliefWeb",
-      "publishedAt": "2026-12-03T16:33:09.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "bad62ce8a7597e239069990d",
-      "title": "Cybersecurity Supply Chain Risk Management (C-SCRM) - CISA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmJRWlFFZDBtbGNFcWdhajg2TElfeTNua3J2OF9xZThMNkZhMnhReXJJSnRHcUFyc1ZUN1NlTWtOLUMzcDA4NDQ2cXJVWkRVbUNVanAyX3p2bnVOT1hOa1F5VkxQYjFYMjdpaWZaSDB3UW12ZmRYai11Y3I5SmkybXQ0RmRrcENBRWpPanZ2MA?oc=5",
-      "source": "news-rss",
-      "domain": "infrastructure-cyber",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "Cybersecurity Supply Chain Risk Management (C-SCRM)&nbsp;&nbsp;CISA (.gov)",
-      "publishedAt": "2026-12-03T14:10:02.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -455,7 +486,7 @@
       "classification": "unverified-lead",
       "description": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat&nbsp;&nbsp;NBC News",
       "publishedAt": "2026-12-03T13:56:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -469,7 +500,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTEF3 Serial Number: 3783 Issue Time: 2026 Dec 03 1209 UTC CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Continuation of Serial Number: 3782 Begin Time: 2026 Nov 29 1320 UTC Yesterday Maximum 2MeV Flux: 2425 pfu Max time: 2026 Dec 02 1305 UTC",
       "publishedAt": "2026-12-03T12:09:35.423Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -483,7 +514,7 @@
       "classification": "official-record",
       "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -497,21 +528,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: WATA20 Serial Number: 1142 Issue Time: 2026 Dec 02 1703 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 03: None (Below G1) Dec 04: G1 (Minor) Dec 05: G1 (Minor) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.noaa.gov/noaa-scales-explanation Potential Impacts: Area of impact primarily poleward of 60 deg",
       "publishedAt": "2026-12-02T17:03:10.203Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "f7ea5f09cf3aae99d6d476e8",
-      "title": "10 Unusual Sights Captured by NOAA’s GOES-R Series Satellites - National Environmental Satellite, Data, and Information Service (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3JDcl9Wc0lkbWdzMUpyTV8zbERsUnJBbGNBWWtOcTdTcWN0c21Tb29JenJkWXRmeFEyNi1EZmxkaWFtQ051WXpCSGpBek9PcEV5eWFiYTdRV3RlN1VkUGRtNUUxQ01CbWxnTTEwcThTSjFwaW0yQjNkZ3pvVjZfOUZnSTl2R1JxUGU4NE5nYTViMy1E?oc=5",
-      "source": "news-rss",
-      "domain": "earth-space",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "10 Unusual Sights Captured by NOAA’s GOES-R Series Satellites&nbsp;&nbsp;National Environmental Satellite, Data, and Information Service (.gov)",
-      "publishedAt": "2026-12-02T16:11:54.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -525,7 +542,21 @@
       "classification": "unverified-lead",
       "description": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&nbsp;&nbsp;National Security Agency (NSA) (.gov)",
       "publishedAt": "2026-12-02T14:34:14.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "79e9d2179acc1d67e379db9f",
+      "title": "Bangladesh Bank Unveils Four-Year Phased Reform Plan for Banking Sector - https://www.businesstimes-bd.com/",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LTEFrbkhhREJIVk05MTlvQXcyZUN0cUNlQWFVUkdBTkRuN3BocklWbTM5OTFqUngxR0pLdlNKeUNhRHlkTHZxdEZkNUdRSUZISTNOcTQ4R1NqdktHSmRVaGh2SE5JQQ?oc=5",
+      "source": "news-rss",
+      "domain": "finance",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "Bangladesh Bank Unveils Four-Year Phased Reform Plan for Banking Sector&nbsp;&nbsp;https://www.businesstimes-bd.com/",
+      "publishedAt": "2026-12-02T12:33:22.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -539,7 +570,21 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTEF3 Serial Number: 3782 Issue Time: 2026 Dec 02 1046 UTC CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Continuation of Serial Number: 3781 Begin Time: 2026 Nov 29 1320 UTC Yesterday Maximum 2MeV Flux: 4648 pfu Max time: 2026 Dec 01 1545 UTC",
       "publishedAt": "2026-12-02T10:46:18.520Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "829d63ee638f9bd28c7c3d8c",
+      "title": "CISA warns agentic offensive frameworks accelerate cyber intrusions, urging stronger defenses across critical infrastructure - Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWVh2N3J1VUU1MWx1TV8tZW9mR1l3RVRfVDQ0RVp1aEJEazVhbVllMXd5RUl6WFJ2cU1wRzFCYjNjZTh4eWJlY0V2WmVPUU1jMVVHSldYRElYaHpsV1ZkZU5qa2hGZ1BpcEd4RGZwd09IRF9GQjlGMmNRLTQzU3lCcEE1NFE3NGpEZ2lER1BZVFdrQTFPWDVVaVFreWEtcy04MlNRdVUyVkVpNDRKd0k1YVBqZGFTLUFQbGJhNkRTZnVRVEJyTzkxUXJBc0V3NE5sUm8wYVZnd2U0dXJzcUxCM29ac3hmLVpUWS1ZSg?oc=5",
+      "source": "news-rss",
+      "domain": "infrastructure-cyber",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "CISA warns agentic offensive frameworks accelerate cyber intrusions, urging stronger defenses across critical infrastructure&nbsp;&nbsp;Industrial Cyber",
+      "publishedAt": "2026-12-02T08:20:02.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -553,7 +598,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-12-02T08:15:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -567,7 +612,7 @@
       "classification": "official-record",
       "description": "Recorded significant earthquake; not a future-event forecast",
       "publishedAt": "2026-12-02T05:09:15.116Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -581,7 +626,7 @@
       "classification": "official-record",
       "description": "Recorded significant earthquake; not a future-event forecast",
       "publishedAt": "2026-12-02T02:57:25.806Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -595,7 +640,7 @@
       "classification": "unverified-lead",
       "description": "November 17 Blackout Rumors Explained: What FEMA's Emergency Alert Test Really Means&nbsp;&nbsp;Speaks Media",
       "publishedAt": "2026-12-02T02:30:33.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -609,7 +654,7 @@
       "classification": "official-record",
       "description": "State: NJ; type: DR",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -623,7 +668,7 @@
       "classification": "unverified-lead",
       "description": "FAA Faces December 7 Deadline for Final BVLOS Drone Rule&nbsp;&nbsp;Dronelife",
       "publishedAt": "2026-12-01T17:43:36.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -637,7 +682,7 @@
       "classification": "unverified-lead",
       "description": "CISA responding to ‘numerous’ AI attacks on federal, state agencies&nbsp;&nbsp;The Record from Recorded Future News",
       "publishedAt": "2026-12-01T17:16:43.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -651,7 +696,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: WATA20 Serial Number: 1141 Issue Time: 2026 Dec 01 1520 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 02: None (Below G1) Dec 03: None (Below G1) Dec 04: G1 (Minor) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.noaa.gov/noaa-scales-explanation Potential Impacts: Area of impact primarily poleward of 6",
       "publishedAt": "2026-12-01T15:20:22.033Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -665,7 +710,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-12-01T10:16:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -679,7 +724,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-12-01T08:58:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -693,7 +738,7 @@
       "classification": "unverified-lead",
       "description": "Arctic security&nbsp;&nbsp;North Atlantic Treaty Organization | NATO",
       "publishedAt": "2026-12-01T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -707,7 +752,7 @@
       "classification": "unverified-lead",
       "description": "Understanding the New Uniform Relocation Act (URA) Rule&nbsp;&nbsp;ICF",
       "publishedAt": "2026-12-01T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -721,7 +766,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTEF3 Serial Number: 3781 Issue Time: 2026 Dec 01 0501 UTC CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Continuation of Serial Number: 3780 Begin Time: 2026 Nov 29 1320 UTC Yesterday Maximum 2MeV Flux: 2194 pfu Max time: 2026 Nov 30 1520 UTC",
       "publishedAt": "2026-12-01T05:01:48.073Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -735,7 +780,7 @@
       "classification": "official-record",
       "description": "State: NM; type: DR",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -749,49 +794,7 @@
       "classification": "official-record",
       "description": "State: KS; type: DR",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "f9afb92084720f20e9dca139",
-      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
-      "source": "usgs",
-      "domain": "earth-space",
-      "kind": "observed-hazard",
-      "classification": "official-record",
-      "description": "Recorded significant earthquake; not a future-event forecast",
-      "publishedAt": "2026-11-30T18:01:30.621Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "b6a32279e651426a3ebbb90a",
-      "title": "Late-night train routes from Yitzhak Navon, Jerusalem temporarily suspended for emergency drills - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaeTdNeXFiU1NNbE9QV3BlcDZ5VjNqRmFBYnc4RklLV0p4NWZpR0xISEtvUWQ2WEFrY29vcjdQRVhKVUphTlY1emRrM3hvUVl1T2N1bEdjMUlGQVlt?oc=5",
-      "source": "news-rss",
-      "domain": "open-source-media",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "Late-night train routes from Yitzhak Navon, Jerusalem temporarily suspended for emergency drills&nbsp;&nbsp;The Jerusalem Post",
-      "publishedAt": "2026-11-30T14:41:08.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "ca677ea17b008b722ed1282c",
-      "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "source": "usgs",
-      "domain": "earth-space",
-      "kind": "observed-hazard",
-      "classification": "official-record",
-      "description": "Recorded significant earthquake; not a future-event forecast",
-      "publishedAt": "2026-11-30T13:36:01.024Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -805,7 +808,7 @@
       "classification": "official-record",
       "description": "Space Weather Message Code: ALTEF3 Serial Number: 3780 Issue Time: 2026 Nov 30 0951 UTC CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu Continuation of Serial Number: 3779 Begin Time: 2026 Nov 29 1320 UTC Yesterday Maximum 2MeV Flux: 3690 pfu Max time: 2026 Nov 29 1635 UTC",
       "publishedAt": "2026-11-30T09:51:54.837Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -819,7 +822,7 @@
       "classification": "unverified-lead",
       "description": "FEMA Requests Comment on Federal Award Reporting for State and Tribal Disaster Case Management&nbsp;&nbsp;CASRAI",
       "publishedAt": "2026-11-30T08:23:26.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -833,7 +836,7 @@
       "classification": "official-record",
       "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -847,21 +850,7 @@
       "classification": "official-record",
       "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "5a80fe641d0d1d4a4c64e366",
-      "title": "China's Central Bank Releases 2026 Financial Stability Report: Studying Mechanism to Provide Liquidity to Non-Bank Institutions - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXWG5wcWJaZDFfeUJyaWwxTkxlMW9wd1QxVDdUa3JiMVVsc1NCekFhTklFT0JRMkRPMmlyNzctSlcxbmUxV2x1R3ZtcDlqSnZwMnBNMWJnUUctMUdMQm16WndPMG1lWEJxelVZdUhwd0djRTNDVXc?oc=5",
-      "source": "news-rss",
-      "domain": "finance",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "China's Central Bank Releases 2026 Financial Stability Report: Studying Mechanism to Provide Liquidity to Non-Bank Institutions&nbsp;&nbsp;BigGo Finance",
-      "publishedAt": "2026-11-27T12:35:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -875,7 +864,7 @@
       "classification": "official-record",
       "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -889,7 +878,7 @@
       "classification": "official-record",
       "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -903,7 +892,7 @@
       "classification": "official-record",
       "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -917,7 +906,7 @@
       "classification": "official-record",
       "description": "The Environmental Protection Agency (EPA) is proposing technical updates to the regulations implementing the Resource Conservation and Recovery Act (RCRA) governing hazardous waste treatment, storage, and disposal facilities (TSDFs), as well as associated permitting requirements. The proposal also includes a few conforming technical updates to the generator and transporter regulations. The RCRA hazardous waste TSDF permitting regulations have rem",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -931,7 +920,7 @@
       "classification": "unverified-lead",
       "description": "Households turn to debt as economic pressures mount&nbsp;&nbsp;Trinidad Guardian",
       "publishedAt": "2026-11-26T12:05:15.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -945,35 +934,21 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-25T10:43:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
     {
-      "id": "ae00b5d7eeacdcf0fb3858ee",
-      "title": "NATO Allies Expect US to Delay Decision on Troop Cuts in Europe - Bloomberg",
+      "id": "177783d236e64cbf3a072ae8",
+      "title": "NATO Allies Expect US to Delay Decision on Troop Cuts in Europe - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcERfVHJLTmhPWjNSbWV3ZElCLW5qeGRvRXJGLVB5SXdtdXZrQXN1MHVIazhqdjVyR0NDN2RodXphLXBqbHdjNS1YMi1kbWFlWmp1cDBmQndoWHVpUkVfY25jVlNhRlB0ejBRNkw0TGdxRzVZS2t1R0RCZVJuSzdJc00tUFBLWDRsanZ5Vl9pQkU1LXAxNGFxZktLOVprVDMzbENiS0loTnFyRzhqbDhSSFRBZWQ?oc=5",
       "source": "news-rss",
       "domain": "military",
       "kind": "public-reporting",
       "classification": "unverified-lead",
-      "description": "NATO Allies Expect US to Delay Decision on Troop Cuts in Europe&nbsp;&nbsp;Bloomberg",
+      "description": "NATO Allies Expect US to Delay Decision on Troop Cuts in Europe&nbsp;&nbsp;Bloomberg.com",
       "publishedAt": "2026-11-25T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "868a1f05591bcd53ba8b8814",
-      "title": "Tension As US Places 10 Middle East Diplomatic Missions on Heightened Security Alert - UG Diplomat",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0VtTkxobGRlZjZvOThhSEsxaUFKQm15QUpDYUVNaE0xdXl1QkFYeU9CMEE4RVpURTM3aHl6cDRueVZDU0FKT284Z3lENUlsdkpWZ3FvNm02NGVMa3Jqa0l3MjFZT2V3OHJDYzlnSHFjX05aYnJYZl9Fdmc5MGwzbmI1WkdYVlB0T2lPanM4SlZOZlRlcTV2al9EWjB2RXp1SndJd2JjOHlsbEZtdk5ocndCaE9ESVk?oc=5",
-      "source": "news-rss",
-      "domain": "geopolitics",
-      "kind": "public-reporting",
-      "classification": "unverified-lead",
-      "description": "Tension As US Places 10 Middle East Diplomatic Missions on Heightened Security Alert&nbsp;&nbsp;UG Diplomat",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -987,7 +962,21 @@
       "classification": "unverified-lead",
       "description": "Avian Influenza | Animal and Plant Health Inspection Service&nbsp;&nbsp;Animal and Plant Health Inspection Service (.gov)",
       "publishedAt": "2026-11-25T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "2a746c523004c15a2e4dec86",
+      "title": "Areas at Risk for Chikungunya - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tOGJoLU93S2lCRzJ0NmFsd3lKaVI5cmR1aDZxell6NzUwUXB1OWFtR3pMRVRRRlZNalllUVBFY244Szh1NTVUZ3hWR19WQklNTEV1c3Y3QkxES3dVZ0tQVzZB?oc=5",
+      "source": "news-rss",
+      "domain": "public-health",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "Areas at Risk for Chikungunya&nbsp;&nbsp;Centers for Disease Control and Prevention | CDC (.gov)",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1001,7 +990,7 @@
       "classification": "unverified-lead",
       "description": "Aurora alert: Solar wind may trigger northern lights in Maine and other U.S. states on Thanksgiving&nbsp;&nbsp;Starlust.org",
       "publishedAt": "2026-11-25T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1015,7 +1004,7 @@
       "classification": "official-record",
       "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1029,21 +1018,7 @@
       "classification": "official-record",
       "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
-      "independentlyVerified": false,
-      "predictedDate": null
-    },
-    {
-      "id": "6b70471ac0ef55ab4b9ca3d0",
-      "title": "CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source": "cisa-exploited-vulnerabilities",
-      "domain": "infrastructure-cyber",
-      "kind": "security-advisory",
-      "classification": "official-record",
-      "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1057,7 +1032,21 @@
       "classification": "official-record",
       "description": "The Centers for Disease Control and Prevention (CDC), in the Department of Health and Human Services (HHS), is extending the expiration date of the interim final rule published on May 27, 2026. This interim final rule removes an exemption for lawful permanent residents from application of regulations implementing section 362 of the Public Health Service (PHS) Act, which authorizes the Secretary, acting through the CDC Director or other delegate, ",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
+      "independentlyVerified": false,
+      "predictedDate": null
+    },
+    {
+      "id": "e3977f1a8a68b22fbfa8b9bb",
+      "title": "Diplomats urge govt to involve civil society in finalising draft cyber security law - The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONlNEXzI2RnBOZ3lEbTBlQzRXMFRFcnlvNmx5SXhLWDZ2OVlZZnVsSHM2N2QtbHRxcXVjVlctMENSNVRjY0l2VUtlSUdoUEhuRkZlT2R4OGJkOEhUR0NIcU4tUXVFSXZpbl93Q05leGR5SUg4akpXMzFPd2NRYXo0Y04xWDI2bW9pRGwzNkdnZTZ4dDlrSmwzcWJnSkxpNGs4UzRxUzFHWjZoeEpJTnpmVVVxQkFSLW14d0FYcXRzRndjZmdta1BoeFJPU05RVzZ2ZzZVdXV1bENJTERGcEE?oc=5",
+      "source": "news-rss",
+      "domain": "geopolitics",
+      "kind": "public-reporting",
+      "classification": "unverified-lead",
+      "description": "Diplomats urge govt to involve civil society in finalising draft cyber security law&nbsp;&nbsp;The Daily Star",
+      "publishedAt": "2026-11-24T16:20:03.000Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1071,7 +1060,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-24T10:44:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1085,7 +1074,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-24T08:15:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1099,7 +1088,7 @@
       "classification": "unverified-lead",
       "description": "Army, FEMA officials give update on planned Iowa detonation&nbsp;&nbsp;The Hill",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1113,7 +1102,7 @@
       "classification": "unverified-lead",
       "description": "Middletown lead azide detonation scheduled for 9 a.m. Wednesday, emergency alert says&nbsp;&nbsp;WQAD",
       "publishedAt": "2026-11-24T08:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1127,7 +1116,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-21T23:15:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1141,7 +1130,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-20T13:16:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1155,7 +1144,7 @@
       "classification": "official-record",
       "description": "The Federal Emergency Management Agency (FEMA) will submit the information collection abstracted below to the Office of Management and Budget for review and clearance in accordance with the requirements of the Paperwork Reduction Act of 1995. FEMA invites the general public to take this opportunity to comment on an extension of a currently approved information collection. In accordance with the requirements of the Paperwork Reduction Act of 1995,",
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1169,7 +1158,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-18T14:11:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1183,7 +1172,7 @@
       "classification": "official-record",
       "description": "Ongoing event (may have begun much earlier than this report)",
       "publishedAt": "2026-11-18T09:44:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1197,7 +1186,7 @@
       "classification": "official-record",
       "description": "The U.S. Geological Survey seeks nominations for individuals to be considered for current and future membership to serve on the Advisory Committee on Landslides (ACL).",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1211,7 +1200,7 @@
       "classification": "official-record",
       "description": "The Office of Refugee Resettlement (ORR), Administration for Children and Families (ACF), U.S. Department of Health and Human Services (HHS), is inviting public comments on the proposed information collection, including proposed changes. The request consists of several forms that will allow the Unaccompanied Alien Children Bureau (UACB) to monitor its care provider facilities for compliance with Federal and State laws and regulations, licensing a",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1225,7 +1214,7 @@
       "classification": "official-record",
       "description": "The U.S. Nuclear Regulatory Commission (NRC) is amending its regulations in response to section 4.(b) of Executive Order (E.O.) 14300, \"Ordering the Reform of the Nuclear Regulatory Commission.\" Specifically, this direct final rule revises the NRC's regulations to reduce the personnel and functions of the Advisory Committee on Reactor Safeguards (ACRS) to the minimum necessary to fulfill the ACRS's statutory obligations.",
       "publishedAt": "2026-11-17T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1239,7 +1228,7 @@
       "classification": "official-record",
       "description": "The Industry Advisory Board (IAB) to the International Energy Agency (IEA) will meet on November 18, 2026, and November 19, 2026, as a hybrid meeting via webinar and in person, in connection with a joint meeting of the IEA's Standing Group on Emergency Questions (SEQ) and the IEA's Standing Group on the Oil Market (SOM) which is scheduled at the same time via webinar and in person.",
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1253,7 +1242,7 @@
       "classification": "official-record",
       "description": "The Centers for Disease Control and Prevention (CDC), a component of the Department of Health and Human Services (HHS), announces it is issuing an Order under Sections 362 and 365 of the Public Health Service Act, and associated implementing regulations, continuing the suspension of the right to introduce certain persons from countries where an outbreak of a quarantinable communicable disease exists. This Order was issued on November 10 and shall",
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1267,7 +1256,7 @@
       "classification": "official-record",
       "description": "FRA is issuing Safety Advisory 2026-02 to alert the passenger rail industry to the severe safety risks associated with advanced chemistry batteries, such as lithium-ion battery (LiB) power sources, carried aboard passenger railcars within electric micromobility vehicles (EMVs). Recent full-scale testing shows that thermal runaway in these battery systems poses rapid and potentially catastrophic thermal, toxicological, and visibility hazards insid",
       "publishedAt": "2026-11-12T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1281,7 +1270,7 @@
       "classification": "official-record",
       "description": "This notice announces the Department of Justice's (\"Department\") issuance of a memorandum titled \"Guidance on Implementing English as the Official Language,\" consistent with Executive Order 14224, titled Designating English as the Official Language of the United States. The Department invites public comments on the memorandum.",
       "publishedAt": "2026-11-12T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     },
@@ -1295,7 +1284,7 @@
       "classification": "official-record",
       "description": "This document provides the public notice that Denton County Transit Authority (DCTA) petitioned FRA for an extension of relief from certain regulations related to passenger equipment.",
       "publishedAt": "2026-11-10T00:00:00.000Z",
-      "collectedAt": "2026-12-07T08:59:04.008Z",
+      "collectedAt": "2026-12-08T02:37:17.030Z",
       "independentlyVerified": false,
       "predictedDate": null
     }
