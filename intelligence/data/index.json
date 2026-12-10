@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:38:16.765Z",
+  "updatedAt": "2026-12-10T03:16:49.884Z",
   "retentionWindowDays": 100,
   "runs": [
+    {
+      "id": "1240f85bdf18cbbb4ee057ac",
+      "generatedAt": "2026-12-10T03:16:49.884Z",
+      "path": "intelligence/data/snapshots/2026/12/10/1240f85bdf18cbbb4ee057ac.json",
+      "officialRecords": 55,
+      "unverifiedLeads": 27,
+      "failedSources": 0,
+      "newOfficial": 7,
+      "newLeads": 8,
+      "notSeenInSample": 7,
+      "reviewCandidates": 0
+    },
     {
       "id": "69f698e5f0168dd52e71e944",
       "generatedAt": "2026-12-09T11:38:16.765Z",
