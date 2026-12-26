@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T06:43:18.460Z",
+  "updatedAt": "2026-12-26T13:45:47.524Z",
   "retentionDays": 100,
   "entries": [
+    {
+      "runId": "20261226134547524",
+      "generatedAt": "2026-12-26T13:45:47.524Z",
+      "counts": {
+        "officialRecords": 53,
+        "unverifiedLeads": 27,
+        "failedOfficialSources": 0,
+        "failedRoleSearches": 0
+      },
+      "newInSample": 5,
+      "reviewCandidateCount": 0
+    },
     {
       "runId": "20261226064318460",
       "generatedAt": "2026-12-26T06:43:18.460Z",
